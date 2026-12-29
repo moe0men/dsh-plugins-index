@@ -81,7 +81,7 @@
         "ru": "Локальное распознавание русской, английской и украинской речи через TinyASR; worker и модели скачиваются из GitHub-релизов.",
         "en": "Local Russian, English and Ukrainian speech recognition with TinyASR; worker and models are downloaded from GitHub releases."
       },
-      "icon": "https://raw.githubusercontent.com/moe0men/dsh-speech-to-text-tinyasr/484ff11e3111197d660c38bf1710f3a2f4767ee8/icon.svg",
+      "icon": "https://raw.githubusercontent.com/moe0men/dsh-speech-to-text-tinyasr/47981ba789c7b1af1366b9b7b4a13157cada7edd/icon.svg",
       "author": "Moe",
       "homepage": "https://github.com/moe0men/dsh-speech-to-text-tinyasr#readme",
       "repository": {
@@ -89,12 +89,12 @@
       },
       "versions": [
         {
-          "version": "0.2.3",
-          "publishTimestamp": 1798577210,
+          "version": "0.2.4",
+          "publishTimestamp": 1798579398,
           "source": {
             "type": "git",
             "url": "https://github.com/moe0men/dsh-speech-to-text-tinyasr",
-            "commit": "484ff11e3111197d660c38bf1710f3a2f4767ee8"
+            "commit": "47981ba789c7b1af1366b9b7b4a13157cada7edd"
           },
           "engines": {
             "dsh": "^0.4.0-rc.1"
