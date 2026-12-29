@@ -40,8 +40,8 @@ const catalog = {
       repo: 'moe0men/dsh-deepseek-tariff',
       title: { ru: 'Индикатор тарифа DeepSeek', en: 'DeepSeek tariff indicator' },
       description: {
-        ru: 'Полоска внизу боковой панели с текущим множителем трафика DeepSeek (×1 или ×2), обратным отсчётом до смены тарифа и расписанием по местному времени.',
-        en: 'Sidebar-foot strip with the current DeepSeek traffic multiplier (×1 or ×2), a countdown to the next tariff change, and a local-time schedule.',
+        ru: 'Полоска внизу боковой панели с текущим множителем трафика DeepSeek (×1 или ×2), обратным отсчётом до смены тарифа, расписанием по местному времени и балансом аккаунта.',
+        en: 'Sidebar-foot strip with the current DeepSeek traffic multiplier (×1 or ×2), a countdown to the next tariff change, a local-time schedule, and the account balance.',
       },
     },
   ],
