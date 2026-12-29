@@ -8,8 +8,8 @@ const output = path.join(root, 'index.json')
 const catalog = {
   title: { ru: 'Плагины Moe для DeepSeek Harness', en: 'Moe plugins for DeepSeek Harness' },
   description: {
-    ru: 'Подсказки орфографии, удаление сессий и локальный голосовой ввод для DeepSeek Harness.',
-    en: 'Spellcheck suggestions, session deletion and local voice input for DeepSeek Harness.',
+    ru: 'Подсказки орфографии, удаление сессий, локальный голосовой ввод и индикатор тарифа для DeepSeek Harness.',
+    en: 'Spellcheck suggestions, session deletion, local voice input and a tariff indicator for DeepSeek Harness.',
   },
   plugins: [
     {
@@ -34,6 +34,14 @@ const catalog = {
       description: {
         ru: 'Локальное распознавание русской, английской и украинской речи через TinyASR; worker и модели скачиваются из GitHub-релизов.',
         en: 'Local Russian, English and Ukrainian speech recognition with TinyASR; worker and models are downloaded from GitHub releases.',
+      },
+    },
+    {
+      repo: 'moe0men/dsh-deepseek-tariff',
+      title: { ru: 'Индикатор тарифа DeepSeek', en: 'DeepSeek tariff indicator' },
+      description: {
+        ru: 'Полоска внизу боковой панели с текущим множителем трафика DeepSeek (×1 или ×2), обратным отсчётом до смены тарифа и расписанием по местному времени.',
+        en: 'Sidebar-foot strip with the current DeepSeek traffic multiplier (×1 or ×2), a countdown to the next tariff change, and a local-time schedule.',
       },
     },
   ],

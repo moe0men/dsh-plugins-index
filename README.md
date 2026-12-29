@@ -17,6 +17,7 @@ https://raw.githubusercontent.com/moe0men/dsh-plugins-index/main/index.json
 - [dsh-spellcheck-menu](https://github.com/moe0men/dsh-spellcheck-menu) — подсказки орфографии для русского и английского языков;
 - [dsh-session-delete](https://github.com/moe0men/dsh-session-delete) — удаление сессий из боковой панели DSH.
 - [dsh-speech-to-text-tinyasr](https://github.com/moe0men/dsh-speech-to-text-tinyasr) — локальный голосовой ввод TinyASR для русского, английского и украинского языков.
+- [dsh-deepseek-tariff](https://github.com/moe0men/dsh-deepseek-tariff) — индикатор тарифа DeepSeek с обратным отсчётом и расписанием по местному времени в боковой панели.
 
 ## Как обновляется индекс
 

@@ -5,8 +5,8 @@
     "en": "Moe plugins for DeepSeek Harness"
   },
   "description": {
-    "ru": "Подсказки орфографии, удаление сессий и локальный голосовой ввод для DeepSeek Harness.",
-    "en": "Spellcheck suggestions, session deletion and local voice input for DeepSeek Harness."
+    "ru": "Подсказки орфографии, удаление сессий, локальный голосовой ввод и индикатор тарифа для DeepSeek Harness.",
+    "en": "Spellcheck suggestions, session deletion, local voice input and a tariff indicator for DeepSeek Harness."
   },
   "plugins": [
     {
@@ -95,6 +95,37 @@
             "type": "git",
             "url": "https://github.com/moe0men/dsh-speech-to-text-tinyasr",
             "commit": "484ff11e3111197d660c38bf1710f3a2f4767ee8"
+          },
+          "engines": {
+            "dsh": "^0.4.0-rc.1"
+          }
+        }
+      ]
+    },
+    {
+      "name": "dsh-deepseek-tariff",
+      "title": {
+        "ru": "Индикатор тарифа DeepSeek",
+        "en": "DeepSeek tariff indicator"
+      },
+      "description": {
+        "ru": "Полоска внизу боковой панели с текущим множителем трафика DeepSeek (×1 или ×2), обратным отсчётом до смены тарифа и расписанием по местному времени.",
+        "en": "Sidebar-foot strip with the current DeepSeek traffic multiplier (×1 or ×2), a countdown to the next tariff change, and a local-time schedule."
+      },
+      "icon": "https://raw.githubusercontent.com/moe0men/dsh-deepseek-tariff/1cea4120da651ba8e1ec351397a3f8049bf68706/icon.svg",
+      "author": "Moe",
+      "homepage": "https://github.com/moe0men/dsh-deepseek-tariff#readme",
+      "repository": {
+        "url": "https://github.com/moe0men/dsh-deepseek-tariff"
+      },
+      "versions": [
+        {
+          "version": "0.1.0",
+          "publishTimestamp": 1798578105,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/moe0men/dsh-deepseek-tariff",
+            "commit": "1cea4120da651ba8e1ec351397a3f8049bf68706"
           },
           "engines": {
             "dsh": "^0.4.0-rc.1"
