@@ -112,7 +112,7 @@
         "ru": "Полоска внизу боковой панели с текущим множителем трафика DeepSeek (×1 или ×2), обратным отсчётом до смены тарифа и расписанием по местному времени.",
         "en": "Sidebar-foot strip with the current DeepSeek traffic multiplier (×1 or ×2), a countdown to the next tariff change, and a local-time schedule."
       },
-      "icon": "https://raw.githubusercontent.com/moe0men/dsh-deepseek-tariff/1bdb27ad742510713dcfbeade1dcde794bccb53b/icon.svg",
+      "icon": "https://raw.githubusercontent.com/moe0men/dsh-deepseek-tariff/219d5c6bf0191316a3586e0b217af56da68da76e/icon.svg",
       "author": "Moe",
       "homepage": "https://github.com/moe0men/dsh-deepseek-tariff#readme",
       "repository": {
@@ -120,12 +120,12 @@
       },
       "versions": [
         {
-          "version": "0.6.0",
-          "publishTimestamp": 1798579032,
+          "version": "0.7.0",
+          "publishTimestamp": 1798579216,
           "source": {
             "type": "git",
             "url": "https://github.com/moe0men/dsh-deepseek-tariff",
-            "commit": "1bdb27ad742510713dcfbeade1dcde794bccb53b"
+            "commit": "219d5c6bf0191316a3586e0b217af56da68da76e"
           },
           "engines": {
             "dsh": "^0.4.0-rc.1"
