@@ -50,7 +50,7 @@
         "ru": "Безвозвратное удаление сессии из меню ••• с подтверждением и очисткой связанных записей.",
         "en": "Permanently delete a session from its ••• menu with confirmation and cleanup of related records."
       },
-      "icon": "https://raw.githubusercontent.com/moe0men/dsh-session-delete/279e1abcfc61bdb6ce29d3aee362e33e2526af06/icon.svg",
+      "icon": "https://raw.githubusercontent.com/moe0men/dsh-session-delete/aff4c24884d871292030e8cae7b66f795ac62665/icon.svg",
       "author": "Moe",
       "homepage": "https://github.com/moe0men/dsh-session-delete#readme",
       "repository": {
@@ -58,12 +58,12 @@
       },
       "versions": [
         {
-          "version": "1.1.1",
-          "publishTimestamp": 1798574863,
+          "version": "1.1.2",
+          "publishTimestamp": 1798579516,
           "source": {
             "type": "git",
             "url": "https://github.com/moe0men/dsh-session-delete",
-            "commit": "279e1abcfc61bdb6ce29d3aee362e33e2526af06"
+            "commit": "aff4c24884d871292030e8cae7b66f795ac62665"
           },
           "engines": {
             "dsh": "^0.4.0-rc.1"
