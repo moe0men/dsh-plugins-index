@@ -8,8 +8,8 @@ const output = path.join(root, 'index.json')
 const catalog = {
   title: { ru: 'Плагины Moe для DeepSeek Harness', en: 'Moe plugins for DeepSeek Harness' },
   description: {
-    ru: 'Подсказки орфографии и удаление сессий для DeepSeek Harness.',
-    en: 'Spellcheck suggestions and session deletion for DeepSeek Harness.',
+    ru: 'Подсказки орфографии, удаление сессий и локальный голосовой ввод для DeepSeek Harness.',
+    en: 'Spellcheck suggestions, session deletion and local voice input for DeepSeek Harness.',
   },
   plugins: [
     {
@@ -26,6 +26,14 @@ const catalog = {
       description: {
         ru: 'Безвозвратное удаление сессии из меню ••• с подтверждением и очисткой связанных записей.',
         en: 'Permanently delete a session from its ••• menu with confirmation and cleanup of related records.',
+      },
+    },
+    {
+      repo: 'moe0men/dsh-speech-to-text-tinyasr',
+      title: { ru: 'Голосовой ввод TinyASR', en: 'TinyASR voice input' },
+      description: {
+        ru: 'Локальное распознавание русской, английской и украинской речи через TinyASR; worker и модели скачиваются из GitHub-релизов.',
+        en: 'Local Russian, English and Ukrainian speech recognition with TinyASR; worker and models are downloaded from GitHub releases.',
       },
     },
   ],

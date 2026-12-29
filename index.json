@@ -5,8 +5,8 @@
     "en": "Moe plugins for DeepSeek Harness"
   },
   "description": {
-    "ru": "Подсказки орфографии и удаление сессий для DeepSeek Harness.",
-    "en": "Spellcheck suggestions and session deletion for DeepSeek Harness."
+    "ru": "Подсказки орфографии, удаление сессий и локальный голосовой ввод для DeepSeek Harness.",
+    "en": "Spellcheck suggestions, session deletion and local voice input for DeepSeek Harness."
   },
   "plugins": [
     {
@@ -64,6 +64,37 @@
             "type": "git",
             "url": "https://github.com/moe0men/dsh-session-delete",
             "commit": "279e1abcfc61bdb6ce29d3aee362e33e2526af06"
+          },
+          "engines": {
+            "dsh": "^0.4.0-rc.1"
+          }
+        }
+      ]
+    },
+    {
+      "name": "dsh-speech-to-text-tinyasr",
+      "title": {
+        "ru": "Голосовой ввод TinyASR",
+        "en": "TinyASR voice input"
+      },
+      "description": {
+        "ru": "Локальное распознавание русской, английской и украинской речи через TinyASR; worker и модели скачиваются из GitHub-релизов.",
+        "en": "Local Russian, English and Ukrainian speech recognition with TinyASR; worker and models are downloaded from GitHub releases."
+      },
+      "icon": "https://raw.githubusercontent.com/moe0men/dsh-speech-to-text-tinyasr/f4cd713167c1aa42697084e65c2afc91fa51f2d8/icon.svg",
+      "author": "Moe",
+      "homepage": "https://github.com/moe0men/dsh-speech-to-text-tinyasr#readme",
+      "repository": {
+        "url": "https://github.com/moe0men/dsh-speech-to-text-tinyasr"
+      },
+      "versions": [
+        {
+          "version": "0.1.0",
+          "publishTimestamp": 1798575982,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/moe0men/dsh-speech-to-text-tinyasr",
+            "commit": "f4cd713167c1aa42697084e65c2afc91fa51f2d8"
           },
           "engines": {
             "dsh": "^0.4.0-rc.1"
